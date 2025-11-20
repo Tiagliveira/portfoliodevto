@@ -7,12 +7,12 @@
 
 Olá! Seja bem-vindo(a) ao meu portfólio. Este projeto foi criado com o objetivo de apresentar minha trajetória como Desenvolvedor Full Stack, destacar meus principais projetos e facilitar o contato para futuras oportunidades profissionais.
 
-🔗 **Acesse o site:** [tiagliveira.github.io/portfoliodevto](https://tiagliveira.github.io/portfoliodevto/)  
-📁 **Código-fonte:** [github.com/Tiagliveira/portfoliodevto](https://github.com/Tiagliveira/portfoliodevto)
+**Acesse o site:** [tiagliveira.github.io/portfoliodevto](https://tiagliveira.github.io/portfoliodevto/)  
+**Código-fonte:** [github.com/Tiagliveira/portfoliodevto](https://github.com/Tiagliveira/portfoliodevto)
 
 ---
 
-## ✨ Sobre mim
+## Sobre mim
 
 Sou Tiago Oliveira, desenvolvedor com experiência em criação de aplicações web modernas, responsivas e funcionais. Tenho paixão por tecnologia, aprendizado contínuo e por transformar ideias em soluções digitais.
 
@@ -23,7 +23,7 @@ Não possuir vinculo com nenhuma plataforma
 
 ---
 
-## 🧠 Habilidades principais
+## Habilidades principais
 
 - Desenvolvimento com **React**, **JavaScript** e **CSS**
 - Criação de interfaces responsivas e intuitivas
@@ -33,7 +33,7 @@ Não possuir vinculo com nenhuma plataforma
 
 ---
 
-## 🛠️ Tecnologias utilizadas neste projeto
+## Tecnologias utilizadas neste projeto
 
 - **React + Vite**: para performance e desenvolvimento moderno
 - **CSS**: para estilização e responsividade
@@ -42,7 +42,7 @@ Não possuir vinculo com nenhuma plataforma
 
 ---
 
-## 📱 O que você verá no site
+## O que você verá no site
 
 - Uma apresentação profissional com design limpo
 - Seção de projetos desenvolvidos
@@ -51,7 +51,7 @@ Não possuir vinculo com nenhuma plataforma
 
 ---
 
-## 📈 Em desenvolvimento
+## Em desenvolvimento
 
 Este portfólio está em constante evolução. Algumas melhorias planejadas:
 
@@ -61,12 +61,12 @@ Este portfólio está em constante evolução. Algumas melhorias planejadas:
 
 ---
 
-## 📬 Contato
+## Contato
 
 Fico à disposição para entrevistas, propostas ou dúvidas:
 
-📧 tiagliveira92@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/tiagoliveira-)
+tiagliveira92@gmail.com  
+[LinkedIn](https://www.linkedin.com/in/tiagoliveira-)
 
 ---
 
